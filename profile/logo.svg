@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="403 -3 240 240" role="img" aria-label="Countheld: a one-eyed tape measure">
+<rect x="403" y="-3" width="240" height="240" rx="44" fill="#f6f4ea"/>
+<path d="M450 160L446 186H434M496 160L501 186H513" fill="none" stroke="#15130c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M452 62Q472 40 492 62" fill="none" stroke="#15130c" stroke-width="7"/>
+<rect x="420" y="60" width="104" height="104" rx="36" fill="#ffd21f" stroke="#15130c" stroke-width="4"/>
+<circle cx="468" cy="106" r="29" fill="#ffffff" stroke="#15130c" stroke-width="4"/>
+<circle cx="476" cy="113" r="13" fill="#15130c"/>
+<circle cx="481" cy="108" r="4.5" fill="#ffffff"/>
+<path d="M441 92Q466 78 497 93" fill="none" stroke="#15130c" stroke-width="6" stroke-linecap="round"/>
+<rect x="520" y="134" width="94" height="20" fill="#ffd21f" stroke="#15130c" stroke-width="3"/>
+<path d="M534 134v11M544 134v6M554 134v11M564 134v6M574 134v11M584 134v6M594 134v11M604 134v6" fill="none" stroke="#15130c" stroke-width="2.4"/>
+<path d="M615 127v34h8" fill="none" stroke="#15130c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="516" y="128" width="9" height="32" rx="3" fill="#15130c"/>
+</svg>
