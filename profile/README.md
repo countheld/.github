@@ -13,6 +13,9 @@ A vault takes people's money and invests it. Its contract reports a total. For s
 that total, and the chain alone cannot show where that part is. Countheld reads the vault, looks for the money, and
 shows the difference.
 
+It also shows **who can stop withdrawals, send the money out, set the total or replace the code** of each vault, and how
+many signatures that takes, for the vaults whose code has been read. A power is not a sign that anyone will use it.
+
 ### **[See the live page](https://countheld.github.io/site/)**
 
 It is for people about to put money into a Stellar vault, for wallets and apps that offer vaults, and for sites that
@@ -25,6 +28,7 @@ publish vault totals.
 | **[site](https://github.com/countheld/site)** | the live page, read again once a day, written in Go |
 
 **Documentation:** [What it shows](https://github.com/countheld/checker#what-it-shows) ·
+[Who can change a vault](https://github.com/countheld/checker#who-can-change-it) ·
 [What it cannot see](https://github.com/countheld/checker#what-it-cannot-see) ·
 [The second check](https://github.com/countheld/checker/blob/main/docs/second-check.md) ·
 [What gets listed](https://github.com/countheld/registry#what-gets-listed) ·
