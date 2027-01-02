@@ -27,7 +27,9 @@ publish vault totals.
 | **[registry](https://github.com/countheld/registry)** | the public list of vaults, with a source for every claim |
 | **[site](https://github.com/countheld/site)** | the live page, read again once a day, written in Go |
 
-**Documentation:** [What it shows](https://github.com/countheld/checker#what-it-shows) ·
+**Documentation:** [How to read a vault page](https://countheld.github.io/site/guide/) ·
+[Why it exists](https://github.com/countheld/checker/blob/main/PRD.md) ·
+[What it shows](https://github.com/countheld/checker#what-it-shows) ·
 [Who can change a vault](https://github.com/countheld/checker#who-can-change-it) ·
 [What it cannot see](https://github.com/countheld/checker#what-it-cannot-see) ·
 [The second check](https://github.com/countheld/checker/blob/main/docs/second-check.md) ·
