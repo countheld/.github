@@ -13,8 +13,8 @@ A vault takes people's money and invests it. Its contract reports a total. For s
 that total, and the chain alone cannot show where that part is. Countheld reads the vault, looks for the money, and
 shows the difference.
 
-It also shows **who can stop withdrawals, send the money out, set the total or replace the code** of each vault, and how
-many signatures that takes, for the vaults whose code has been read. A power is not a sign that anyone will use it.
+It also shows **who can stop withdrawals, send the money out, set the total, change the fee or replace the code** of each vault,
+and how many signatures that takes, for the vaults whose code has been read. A power is not a sign that anyone will use it.
 
 ### **[See the live page](https://countheld.github.io/site/)**
 
