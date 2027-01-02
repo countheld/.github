@@ -7,19 +7,33 @@
 [![Documentation](https://img.shields.io/badge/read-documentation-blue)](https://github.com/countheld/checker#readme)
 [![Live page](https://img.shields.io/badge/see-the%20live%20page-brightgreen)](https://countheld.github.io/site/)
 
-**Countheld** shows what each **Stellar** yield vault says it has, next to how much of that anyone can see on the chain.
+**Before you trust a vault's numbers, see what the chain can account for.**
 
-A vault takes people's money and invests it. Its contract reports a total. For some vaults a person types in part of
-that total, and the chain alone cannot show where that part is. Countheld reads the vault, looks for the money, and
-shows the difference.
+**Countheld** reads what a **Stellar** vault says it holds, looks for that money on chain, and shows how much it can
+see, how much it cannot, and where each number comes from.
 
-It also shows **who can stop withdrawals, send the money out, set the total, change the fee or replace the code** of each vault,
-and how many signatures that takes, for the vaults whose code has been read. A power is not a sign that anyone will use it.
+## Why this exists
+
+A vault takes people's money and invests it, and its contract reports a total. Sometimes the contract works that total
+out itself. For some vaults a person types in part or all of it. From the outside the two look the same, and it is just
+as hard to tell who could stop a withdrawal or move the money.
+
+## What you get
+
+- **How much of each total can be seen**, and where: in the vault, in the wallets it names, in lending pools.
+- **Who can stop withdrawals, send the money out, set the total, change the fee or replace the code**, and how many
+  signatures that takes, for the versions of code that have been read. A power is not a sign that anyone will use it.
+- **Links to the sources** for where each total comes from, so you can open them and disagree.
+- **A page anyone can read**, with no account and no wallet, and the same figures as a file for other programs.
+
+It is **not** proof of solvency or of reserves, not a security audit, not a promise that money is safe, and not advice.
 
 ### **[See the live page](https://countheld.github.io/site/)**
 
 It is for people about to put money into a Stellar vault, for wallets and apps that offer vaults, and for sites that
 publish vault totals.
+
+## The three parts
 
 | Repository | What it is |
 |---|---|
@@ -28,7 +42,8 @@ publish vault totals.
 | **[site](https://github.com/countheld/site)** | the live page, read again once a day, written in Go |
 
 **Documentation:** [How to read a vault page](https://countheld.github.io/site/guide/) ·
-[Why it exists](https://github.com/countheld/checker/blob/main/PRD.md) ·
+[Why it exists](https://github.com/countheld/checker#why-this-exists) ·
+[What is covered](https://github.com/countheld/checker#what-is-covered) ·
 [What it shows](https://github.com/countheld/checker#what-it-shows) ·
 [Who can change a vault](https://github.com/countheld/checker#who-can-change-it) ·
 [What it cannot see](https://github.com/countheld/checker#what-it-cannot-see) ·
